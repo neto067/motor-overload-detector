@@ -12,8 +12,7 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Dados (imagens térmicas podem ser pesadas para versionar)
-# Remova esta linha se quiser subir as imagens junto do repositório
+# Dados (imagens térmicas)
 data/
 
 # SO / editores
