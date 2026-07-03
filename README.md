@@ -63,9 +63,6 @@ motor-overload-detector/
 ├── .gitignore
 └── README.md
 ```
-
-> **Nota:** a pasta `data/` está no `.gitignore` por padrão (imagens tendem a pesar o repositório). Se quiser versionar as imagens junto, é só remover essa linha do `.gitignore`.
-
 ## 🚀 Como rodar
 
 ```bash
