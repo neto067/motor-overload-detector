@@ -1,0 +1,22 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados (imagens térmicas podem ser pesadas para versionar)
+# Remova esta linha se quiser subir as imagens junto do repositório
+data/
+
+# SO / editores
+.DS_Store
+.vscode/
+.idea/
